@@ -2,7 +2,7 @@
 
 [Khám phá cảnh 3D](https://useracc224.github.io/hoi-an-night/) · [Góc Phố cổ](https://useracc224.github.io/hoi-an-night/?v=2)
 
-Rê chuột để nhìn quanh, bấm vào cảnh để giữ hoặc thả góc nhìn và cuộn để thu phóng. Trên điện thoại, vuốt một ngón để xoay và chụm hai ngón để thu phóng. Nhấn R hoặc nút ↶ để đặt lại góc hiện tại. Ở ba góc đầu, dùng WASD để di chuyển.
+Bấm **Auto tour** để tham quan tự động. Bấm **Dừng tour** hoặc nhấn Esc để giữ góc hiện tại. Rê chuột để nhìn quanh, bấm vào cảnh để giữ hoặc thả góc nhìn và cuộn để thu phóng. Trên điện thoại, vuốt một ngón để xoay và chụm hai ngón để thu phóng. Nhấn R hoặc nút ↶ để đặt lại góc hiện tại. Ở ba góc đầu, dùng WASD để di chuyển.
 
 Kho chứa bản dựng tĩnh cho GitHub Pages. Cảnh mô phỏng một góc phố ven sông bằng Three.js, WebGPU và WebGL2. Ánh sáng được tính trước bằng Blender.
 
